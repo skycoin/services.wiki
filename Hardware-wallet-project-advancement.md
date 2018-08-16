@@ -176,3 +176,4 @@ Known bugs and code improvements:
 * Code would be more easy to work on if there was a "device-wallet" factory (very useful when we will fix issue [#1709](https://github.com/skycoin/skycoin/issues/1709))
 * When the wallet is waiting for a PIN code we might have to create a callback to be called when the pin code arrives (current code makes the GUI to say what the PIN code is sent for, and the parameters need to be repeated).
 * Pin code integration for Check signature message in skycoin-cli [issue #1775](https://github.com/skycoin/skycoin/issues/1775)
+* update [e2e tests](https://github.com/skycoin/skycoin/issues/1783)
