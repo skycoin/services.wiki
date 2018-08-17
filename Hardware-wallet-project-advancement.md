@@ -113,7 +113,17 @@ It is worth mentioning
 
 ## Factory test mode
 
-**TODO** [check this issue](https://github.com/skycoin/services/issues/133)
+This mode is called by a long press on the "Yes button" (2 seconds).
+
+If the user confirms he wants to perform a factory test:
+
+The device performs the following steps:
+- blinks the screen 10 times switching on and off all the led of the screen 
+- asks user to press No button
+- asks user to press Yes button
+- prints success or fail 
+
+In case of problem reopen [this issue](https://github.com/skycoin/services/issues/133).
 
 ## Notes for developpers
 
