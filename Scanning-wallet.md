@@ -26,4 +26,4 @@ There are 4 scanning operations, which are used to scan N blocks of the blockcha
 Lets find a block within the blockchain with the following blockheight 10 and scan it.
 
 
-![scanning-wallet](https://www.skycoin.net/docs/user-guides/wallets/scanning_wallet.jpg)
+![scanning-wallet](https://user-images.githubusercontent.com/26845312/54880226-8160e400-4e7d-11e9-8314-44ad7ba87101.jpg)
